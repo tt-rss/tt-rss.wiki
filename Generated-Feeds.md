@@ -80,4 +80,4 @@ specifier because unread articles are never part of the feed).
 -   ``date_reverse`` - reverse sort by batch date
 -   ``feed_dates`` - sort by feed-provided article dates
 
-See also: [PublishArticles](PublishArticles.md)
+See also: [[Publish Articles]]

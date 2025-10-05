@@ -2,7 +2,7 @@
 
 You can publish selected articles to a special RSS feed, accessible to anyone
 who knows the special randomly-generated URL. This works independently of
-[GeneratedFeeds](GeneratedFeeds.md) which allows you to share entire feeds,
+[[Generated Feeds]] which allows you to share entire feeds,
 categories, etc.
 
 You can mark articles as published by clicking [standard feed

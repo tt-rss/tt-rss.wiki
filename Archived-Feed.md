@@ -1,8 +1,7 @@
 # Archived Feed
 
 Archived is the place for articles for which originating feed no longer exists.
-It's either Starred articles from unsubscribed feeds or [externally shared
-data](ShareAnything.md).
+It's either Starred articles from unsubscribed feeds or [externally shared data](Share-Anything).
 
 !!! notice
 

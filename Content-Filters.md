@@ -61,7 +61,7 @@ actually delete anything from the database
 3. ``Set starred`` - sets article starred automatically on import
 4. ``Assign tags`` - assigns a comma-separated list of custom tags on import
 5. ``Publish article`` - sets article published automatically on import
-6. ``Modify score`` ([Scoring](Scoring.md)) - modifies article overall score based on
+6. ``Modify score`` ([[Scoring]]) - modifies article overall score based on
 the parameter, a signed integer number. Final article score is calculated after all filters had been applied and is a sum of all matched scoring actions.
 7. ``Assign label`` - assigns specified label to the article on import
 8. ``Stop / Do nothing`` - stops further filter processing for this article, no following filters will be checked nor rules applied.

@@ -6,7 +6,7 @@ the database, modify how articles are rendered, alter feed data, and
 much more.
 
 You can use sample plugins bundled with tt-rss and [other
-plugins](../Plugins.md) as a starting point. Ask on the forums if you need help
+plugins](Plugins) as a starting point. Ask on the forums if you need help
 with anything specific.
 
 Some useful information may be found here:

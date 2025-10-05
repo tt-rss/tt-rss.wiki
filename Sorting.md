@@ -15,7 +15,7 @@ selected feed: `Default`, `Newest`, `Oldest`, `Title`.
 
 This is the default (surprise!) and is recommended.
 
-1. Descending [score](Scoring.md).
+1. Descending [score](Scoring).
 2. Descending date/time the article was added into the Tiny Tiny RSS database.
 3. Descending date/time the feed's site states the article was published or changed.
 
