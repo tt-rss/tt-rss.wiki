@@ -5,7 +5,7 @@ hide:
 
 # FAQ
 
-!!! notice
+[!NOTE]
 
     [Docker-related stuff has a separate FAQ page](Installation-Notes#faq)
 

@@ -1,6 +1,6 @@
 # Search Syntax
 
-!!! notice
+[!NOTE]
 
     This only applies to built-in search, other search plugins like may override this syntax.
 

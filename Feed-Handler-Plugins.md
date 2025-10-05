@@ -1,6 +1,6 @@
 # Feed handler plugins
 
-!!! warning
+[!WARNING]
 
     Unless you have a strong need for these plugins, using them is not recommended. If
     you do use them, at least don't enable them for all feeds.

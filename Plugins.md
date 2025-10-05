@@ -27,7 +27,7 @@ https://github.com/topics/tt-rss-plugin , https://github.com/topics/ttrss-plugin
 
 ### Installing plugins
 
-!!! notice
+[!NOTE]
 
     First party plugins can be added via built-in plugin installer in `Preferences` &rarr; `Plugins`.
 
@@ -41,11 +41,11 @@ https://github.com/supahgreg?tab=repositories&q=tt-rss-plugin&sort=name
 
 ## Third party plugins
 
-!!! warning
+[!WARNING]
 
     We’re not responsible for third party plugins. Use at your own risk.
 
-!!! notice
+[!NOTE]
 
     Third party plugins may be unmaintained and incompatible with newer tt-rss
     code (especially those from the old forums). Please report plugin-related
