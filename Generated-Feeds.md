@@ -6,10 +6,9 @@ this icon:
 
 ![](../images/gen_feed_icon.png)
 
-[!WARNING]
-
-    Subscribing to your own feed of search results is going to produce
-    duplicate articles on each and every feed update.
+> [!WARNING]
+> Subscribing to your own feed of search results is going to produce
+> duplicate articles on each and every feed update.
 
 ## Data protection
 

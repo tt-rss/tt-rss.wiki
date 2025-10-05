@@ -1,9 +1,8 @@
 # Securing Cache Directories
 
-[!NOTE]
-
-    Official container images restrict `/cache` access by default. This page applies only to
-    legacy host installations.
+> [!NOTE]
+> Official container images restrict `/cache` access by default. This page applies only to
+> legacy host installations.
 
 While nothing critical is stored in cache directories by tt-rss nor do files
 have easily guessable names, you may consider forbidding external access over

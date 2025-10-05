@@ -6,9 +6,8 @@ The Docker images related to https://github.com/supahgreg/tt-rss are:
 * https://hub.docker.com/r/supahgreg/tt-rss
 * https://hub.docker.com/r/supahgreg/tt-rss-web-nginx
 
-[!NOTE]
-
-    Podman is not Docker. Please don't report issues when using Podman or podman-compose.
+> [!NOTE]
+> Podman is not Docker. Please don't report issues when using Podman or podman-compose.
 
 This setup uses PostgreSQL and runs tt-rss using several containers as outlined below. We recommend using an external [Patroni cluster](https://patroni.readthedocs.io/en/latest/) instead of a single `db` container in production deployments.
 
@@ -171,11 +170,10 @@ services:
 
 `BUILDKIT_CONTEXT_KEEP_GIT_DIR` build argument is needed to display tt-rss version info properly. If that doesn't work for you (no BuildKit?) you'll have to resort to terrible hacks.
 
-[!WARNING]
+> [!WARNING]
+> Self-built images are not necessarily supported (i.e. best effort only).
 
-    Self-built images are not supported.
-
-### I got the updated compose file above and now my database keeps restarting
+### I got the updated Docker Compose file above and now my database keeps restarting
 
 Error message: The data directory was initialized by PostgreSQL version 12, which is not compatible with this version 15.4.
 
@@ -266,9 +264,8 @@ Note: `sudo -E` is needed to keep environment variables.
 
 ### How do I add plugins and themes?
 
-[!NOTE]
-
-    First party plugins can be added using plugin installer in `Preferences` &rarr; `Plugins`.
+> [!NOTE]
+> First party plugins can be added using plugin installer in `Preferences` &rarr; `Plugins`.
 
 By default, tt-rss code is stored on a persistent docker volume (``app``). You can find
 its location like this:

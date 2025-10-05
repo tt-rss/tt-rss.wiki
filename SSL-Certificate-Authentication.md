@@ -1,10 +1,9 @@
 # SSL Certificate Authentication
 
-[!WARNING]
-
-    This guide is considered legacy and is no longer supported as it is not compatible with
-    [stock docker compose](Installation-Notes) setup. Please don't report any issues when
-    trying to DIY this.
+> [!WARNING]
+> This guide is considered legacy and is no longer supported as it is not compatible with the
+> [stock Docker Compose](Installation-Notes) setup. Please don't report any issues when
+> trying to DIY this.
 
 This article details the steps to enable user authentication with TT-RSS using a client certificate.
 

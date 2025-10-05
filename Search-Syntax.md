@@ -1,8 +1,7 @@
 # Search Syntax
 
-[!NOTE]
-
-    This only applies to built-in search, other search plugins like may override this syntax.
+> [!NOTE]
+> This only applies to built-in search, other search plugins like may override this syntax.
 
 Search query consists of several keywords. Keyword starting with "-" is considered a negative match. Several special keywords are available:
 

@@ -5,9 +5,8 @@ hide:
 
 # FAQ
 
-[!NOTE]
-
-    [Docker-related stuff has a separate FAQ page](Installation-Notes#faq)
+> [!NOTE]
+> [Docker-related stuff has a separate FAQ page](Installation-Notes#faq)
 
 ### I want to check how tt-rss renders my feed / the feed I'm trying to use is parsed incorrectly
 
