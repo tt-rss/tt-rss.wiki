@@ -1,5 +1,3 @@
-# Email Digests
-
 Users may opt into receiving daily (sent once every 24 hours) digests of unread headlines via email.
 
 Digests are sent out by the update daemon or if running <code>update.php —feeds</code>

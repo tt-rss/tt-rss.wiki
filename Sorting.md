@@ -1,5 +1,3 @@
-# Sorting
-
 Tiny Tiny RSS provides four options for how articles appear within a
 selected feed: `Default`, `Newest`, `Oldest`, `Title`.
 

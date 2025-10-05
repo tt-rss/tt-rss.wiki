@@ -1,5 +1,3 @@
-# SSL Certificate Authentication
-
 > [!WARNING]
 > This guide is considered legacy and is no longer supported as it is not compatible with the
 > [stock Docker Compose](Installation-Notes) setup. Please don't report any issues when

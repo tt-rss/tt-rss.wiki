@@ -1,10 +1,3 @@
----
-hide:
-  - navigation
----
-
-# Themes
-
 Install by copying theme CSS (and any other content, if needed) into ``themes.local`` directory under tt-rss root, then you'll be able to activate it in preferences.
 
 **Please note that we’re not responsible for third party themes. Use at your own risk.**

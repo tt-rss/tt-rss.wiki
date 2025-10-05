@@ -1,10 +1,3 @@
----
-hide:
-  - navigation
----
-
-# Plugins
-
 Tiny Tiny RSS supports many kinds of plugins: social plugins which share
 articles to various sites, article filter plugins which mangle feed-provided
 data on import (for example, inlining images or extracting full article text

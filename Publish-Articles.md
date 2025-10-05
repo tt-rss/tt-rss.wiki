@@ -1,5 +1,3 @@
-# Published Articles
-
 You can publish selected articles to a special RSS feed, accessible to anyone
 who knows the special randomly-generated URL. This works independently of
 [[Generated Feeds]] which allows you to share entire feeds,

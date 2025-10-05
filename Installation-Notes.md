@@ -1,5 +1,3 @@
-# Installation Guide
-
 The recommended way to run tt-rss is under Docker.
 
 The Docker images related to https://github.com/supahgreg/tt-rss are:

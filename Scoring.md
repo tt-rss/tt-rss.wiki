@@ -1,5 +1,3 @@
-# Scoring
-
 Scoring is supported in a way similar to some newsreaders. Score is calculated
 on article import using special filters with a "Modify score" action.
 

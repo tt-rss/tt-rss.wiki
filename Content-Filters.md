@@ -1,5 +1,3 @@
-# Filters
-
 Filters are a very powerful and flexible tool which may significantly ease the
 task of extracting useful information from the sea of data that is RSS feeds.
 Filters are applied to articles based on [regular

@@ -1,5 +1,3 @@
-# Securing Cache Directories
-
 > [!NOTE]
 > Official container images restrict `/cache` access by default. This page applies only to
 > legacy host installations.

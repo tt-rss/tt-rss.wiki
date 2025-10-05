@@ -1,11 +1,4 @@
----
-hide:
-  - navigation
----
-
-# Android client
-
-## **IMPORTANT** 
+## **IMPORTANT**
 
 This content is no longer accurate, given the original tt-rss project has closed.
 

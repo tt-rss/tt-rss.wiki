@@ -1,5 +1,3 @@
-# Generated Feeds
-
 You can generate a feed (in Atom or JSON format) for almost anything displayed
 in headlines buffer (e.g. actual feeds, Labels, Categories, etc.) by clicking
 this icon:
