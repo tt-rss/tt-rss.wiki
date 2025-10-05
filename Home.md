@@ -2,9 +2,15 @@ Tiny Tiny RSS is a free and open source web-based news feed (RSS/Atom) reader an
 
 ## Screenshots
 
-<img src="images/tt-rss/25.05/Screenshot_2025-05-10_at_09.22.19.webp" width="350" style="float: left">
-<img src="images/tt-rss/25.05/Screenshot_2025-05-10_at_09.21.21.webp" width="350" style="float: left">
-<img src="images/tt-rss/25.05/Screenshot_2025-05-10_at_09.22.50.webp" width="350">
+<a href="images/tt-rss/25.05/Screenshot_2025-05-10_at_09.22.19.webp">
+  <img src="images/tt-rss/25.05/Screenshot_2025-05-10_at_09.22.19.webp" width="350" style="float: left">
+</a>
+<a href="images/tt-rss/25.05/Screenshot_2025-05-10_at_09.21.21.webp">
+  <img src="images/tt-rss/25.05/Screenshot_2025-05-10_at_09.21.21.webp" width="350" style="float: left">
+</a>
+<a href="images/tt-rss/25.05/Screenshot_2025-05-10_at_09.22.50.webp">
+  <img src="images/tt-rss/25.05/Screenshot_2025-05-10_at_09.22.50.webp" width="350">
+</a>
 
 ## Features
 
