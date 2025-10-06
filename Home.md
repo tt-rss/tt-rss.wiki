@@ -32,7 +32,7 @@ You will need the following:
 * A modern web browser.  This generally means a recent version of Chrome/Chromium or Firefox.
 * A system running Docker.
 
-See  [[Installation-Guide]] for detailed instructions.
+See the [[Installation Guide]] for detailed instructions.
 
 > [!WARNING]
 > If you choose to run tt-rss without using Docker support might be limited.
