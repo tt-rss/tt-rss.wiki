@@ -19,7 +19,7 @@ Tiny Tiny RSS (tt-rss) is a free, flexible, open source, web-based news feed (RS
   - [sharing arbitrary content through tt-rss](Share-Anything)
   - [Plugins](Plugins) and [themes](Themes)
   - embedding full article content via readability and site-specific plugins
-  - deduplication, including [perceptual hashing](https://github.com/supahgreg/tt-rss-plugin-perceptual-image-hash) for images
+  - deduplication, including [perceptual hashing](https://github.com/tt-rss/tt-rss-plugin-perceptual-image-hash) for images
   - podcasts
   - [flexible article filtering](Content-Filters)
   - [JSON API](Api-Reference)
@@ -43,12 +43,12 @@ See the [[Installation Guide]] for detailed instructions.
 
 ## Get in touch
 
-* Go to https://github.com/supahgreg/tt-rss/discussions if you have questions or want to discuss something.
-* Go to https://github.com/supahgreg/tt-rss/issues if you want to report an issue, request an enhancement/feature, etc.
+* Go to https://github.com/tt-rss/tt-rss/discussions if you have questions or want to discuss something.
+* Go to https://github.com/tt-rss/tt-rss/issues if you want to report an issue, request an enhancement/feature, etc.
 
 ## Development and Contributing
 
 * Contributions (code, translations, reporting issues, etc.) are welcome.
-* Development and issue tracking primarily happens in https://github.com/supahgreg/tt-rss .
+* Development and issue tracking primarily happens in https://github.com/tt-rss/tt-rss .
 * (not quite ready for this post-`tt-rss.org`) ~~Help translate tt-rss into your own language using [Weblate](https://hosted.weblate.org/engage/tt-rss/)~~
 

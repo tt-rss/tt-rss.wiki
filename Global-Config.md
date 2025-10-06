@@ -1,6 +1,6 @@
 All settings (see `_DEFAULTS[]` for default values) are listed here:
 
-- https://github.com/supahgreg/tt-rss/blob/main/classes/Config.php (source code, including default values)
+- https://github.com/tt-rss/tt-rss/blob/main/classes/Config.php (source code, including default values)
 
 It is preferred to adjust tt-rss global configuration through the environment, i.e. defined in `.env` when using docker-compose setup:
 

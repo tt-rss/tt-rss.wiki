@@ -29,7 +29,7 @@ i.e. ``Af_ExamplePlugin`` should be copied to ``plugins.local/af_exampleplugin``
 
 ## First party plugins (maintained on this site but not bundled with tt-rss)
 
-https://github.com/supahgreg?tab=repositories&q=tt-rss-plugin&sort=name
+https://github.com/orgs/tt-rss/repositories?q=tt-rss-plugin+sort%3Aname-asc
 
 ## Third party plugins
 
