@@ -32,12 +32,12 @@ You will need the following:
 * A modern web browser.  This generally means a recent version of Chrome/Chromium or Firefox.
 * A system running Docker.
 
-See the [Docker installation guide](Installation-Notes) for detailed instructions.
+See  [[Installation-Guide]] for detailed instructions.
 
 > [!WARNING]
 > If you choose to run tt-rss without using Docker support might be limited.
 
-> [!INFO]
+> [!NOTE]
 > Tiny Tiny RSS uses a continuous development model based on the `main` branch, which is considered stable.
 > It's strongly recommended that you remain current-- meaning using either the most recent Docker image(s) or commit on `main`.
 
