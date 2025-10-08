@@ -16,7 +16,7 @@ The app's source code may be found at https://github.com/tt-rss/tt-rss-android .
 
 [<img src="images/tt-rss-android/Screenshot_20250509_135426.webp" width="120" align="left">](images/tt-rss-android/Screenshot_20250509_135426.webp)
 
-[<img src="images/tt-rss-android/Screenshot_20250509_135438.webp" width="120" align="left">](images/tt-rss-android/Screenshot_20250509_135438.webp)
+[<img src="images/tt-rss-android/Screenshot_20250509_135438.webp" width="120">](images/tt-rss-android/Screenshot_20250509_135438.webp)
 
 ## Download
 
