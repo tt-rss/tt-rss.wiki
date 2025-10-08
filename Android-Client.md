@@ -8,17 +8,15 @@ The app's source code may be found at https://github.com/tt-rss/tt-rss-android .
 
 ## Screenshots
 
-<p float="left">
-  [<img src="images/tt-rss-android/Screenshot_20250509_135136.webp" width="120">](images/tt-rss-android/Screenshot_20250509_135136.webp)
+[<img src="images/tt-rss-android/Screenshot_20250509_135136.webp" width="120" align="left">](images/tt-rss-android/Screenshot_20250509_135136.webp)
 
-  [<img src="images/tt-rss-android/Screenshot_20250509_135154.webp" width="120">](images/tt-rss-android/Screenshot_20250509_135154.webp)
+[<img src="images/tt-rss-android/Screenshot_20250509_135154.webp" width="120" align="left">](images/tt-rss-android/Screenshot_20250509_135154.webp)
 
-  [<img src="images/tt-rss-android/Screenshot_20250509_135217.webp" width="120">](images/tt-rss-android/Screenshot_20250509_135217.webp)
+[<img src="images/tt-rss-android/Screenshot_20250509_135217.webp" width="120" align="left">](images/tt-rss-android/Screenshot_20250509_135217.webp)
 
-  [<img src="images/tt-rss-android/Screenshot_20250509_135426.webp" width="120">](images/tt-rss-android/Screenshot_20250509_135426.webp)
+[<img src="images/tt-rss-android/Screenshot_20250509_135426.webp" width="120" align="left">](images/tt-rss-android/Screenshot_20250509_135426.webp)
 
-  [<img src="images/tt-rss-android/Screenshot_20250509_135438.webp" width="120">](images/tt-rss-android/Screenshot_20250509_135438.webp)
-</p>
+[<img src="images/tt-rss-android/Screenshot_20250509_135438.webp" width="120" align="left">](images/tt-rss-android/Screenshot_20250509_135438.webp)
 
 ## Download
 
