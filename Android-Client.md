@@ -1,18 +1,22 @@
 ## **IMPORTANT**
 
-This content is no longer accurate, given the original tt-rss project has closed.
+The original tt-rss-android project, hosted at https://tt-rss.org/ and its various subdomains,
+[will be gone after 2025-11-01](https://community.tt-rss.org/t/the-end-of-tt-rss-org/7164),
+and so this page's content will no longer be applicable.
+
+The app's source code may be found at https://github.com/tt-rss/tt-rss-android .
 
 ## Screenshots
 
-![](images/tt-rss-android/Screenshot_20250509_135136.webp){ width="120", align=left }
+[<img src="images/tt-rss-android/Screenshot_20250509_135136.webp" width="120" style="float: left">](images/tt-rss-android/Screenshot_20250509_135136.webp)
 
-![](images/tt-rss-android/Screenshot_20250509_135154.webp){ width="120", align=left }
+[<img src="images/tt-rss-android/Screenshot_20250509_135154.webp" width="120" style="float: left">](images/tt-rss-android/Screenshot_20250509_135154.webp)
 
-![](images/tt-rss-android/Screenshot_20250509_135217.webp){ width="120", align=left }
+[<img src="images/tt-rss-android/Screenshot_20250509_135217.webp" width="120" style="float: left">](images/tt-rss-android/Screenshot_20250509_135217.webp)
 
-![](images/tt-rss-android/Screenshot_20250509_135426.webp){ width="120", align=left }
+[<img src="images/tt-rss-android/Screenshot_20250509_135426.webp" width="120" style="float: left">](images/tt-rss-android/Screenshot_20250509_135426.webp)
 
-![](images/tt-rss-android/Screenshot_20250509_135438.webp){ width="120" }
+[<img src="images/tt-rss-android/Screenshot_20250509_135438.webp" width="120">](images/tt-rss-android/Screenshot_20250509_135438.webp)
 
 ## Download
 
