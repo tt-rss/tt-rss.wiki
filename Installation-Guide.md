@@ -1,6 +1,6 @@
 The main (and recommended) way to run tt-rss is under Docker.
 
-Docker images for https://github.com/tt-rss/tt-rss are being built and published
+Docker images for https://github.com/tt-rss/tt-rss are being built (for `linux/amd64` and `linux/arm64`) and published
 ([via GitHub Actions](https://github.com/tt-rss/tt-rss/actions/workflows/publish.yml)) to:
 * Docker Hub (as [supahgreg/tt-rss](https://hub.docker.com/r/supahgreg/tt-rss/) and [supahgreg/tt-rss-web-nginx](https://hub.docker.com/r/supahgreg/tt-rss-web-nginx/)).
 * GitHub Container Registry (as [ghcr.io/tt-rss/tt-rss](https://github.com/orgs/tt-rss/packages/container/package/tt-rss)
