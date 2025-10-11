@@ -1,10 +1,12 @@
 ## **IMPORTANT**
 
-The original tt-rss-android project, hosted at https://tt-rss.org/ and its various subdomains,
-[will be gone after 2025-11-01](https://community.tt-rss.org/t/the-end-of-tt-rss-org/7164),
-and so this page's content will no longer be applicable.
-
-The app's source code may be found at https://github.com/tt-rss/tt-rss-android .
+* The original tt-rss-android project, hosted at https://tt-rss.org/ and its various subdomains,
+  [will be gone after 2025-11-01](https://community.tt-rss.org/t/the-end-of-tt-rss-org/7164).
+* There are currently no plans to continue maintaining the app.
+* The app's source code may be found at https://github.com/tt-rss/tt-rss-android .
+* **APK downloads from https://gitlab.tt-rss.org/tt-rss/tt-rss-android/-/releases are no longer working.  This is likely permanent.**
+* This page's content should only be treated as a historical reference.
+* Refer to https://github.com/tt-rss/tt-rss/discussions/29 for more information.
 
 ## Screenshots
 
